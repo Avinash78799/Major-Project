@@ -1,0 +1,19 @@
+In Browser:
+- putty browser
+- click on link Download PuTTY
+- in Alternative binary files: in putty.exe (the SSH and Telnet client itself)
+  - 64-bit x86: putty.exe [1st link in 2nd box]
+Run putty.exe file:
+Connection/SSH/Tunnels:
+- Source-8888
+- Destination-localhost:8888
+- Add
+Session:
+- IP-10.10.60.2
+- Open
+Accept
+Command Prompt:
+- login-gnit
+- password-Gnit@123
+Open new tab in browser with localhost:8888
+- password:Gnit@123
